@@ -6,7 +6,7 @@
 	"Description": "Native Blueprint and UMG charts rendered by Slate. No browser, materials, or third-party dependencies.",
 	"Category": "Frozen Forest",
 	"CreatedBy": "Frozen Forest Reality Technologies",
-	"EngineVersion": "5.8.0",
+	"EngineVersion": "5.9.0",
 	"CanContainContent": true,
 	"Installed": false,
 	"Modules": [
